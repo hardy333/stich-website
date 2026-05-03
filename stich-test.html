@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f9f9fc",
+                    "surface-variant": "#e2e2e5",
+                    "inverse-surface": "#2f3133",
+                    "on-secondary-fixed": "#0d1d2a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#939698",
+                    "inverse-on-surface": "#f0f0f3",
+                    "inverse-primary": "#abc7ff",
+                    "on-primary": "#ffffff",
+                    "outline": "#747781",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#e8e8ea",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#f9f9fc",
+                    "on-tertiary-fixed-variant": "#434749",
+                    "on-secondary-container": "#556474",
+                    "surface-container-low": "#f3f3f6",
+                    "on-surface": "#1a1c1e",
+                    "on-secondary-fixed-variant": "#394857",
+                    "surface-container-highest": "#e2e2e5",
+                    "primary": "#00193c",
+                    "on-tertiary-fixed": "#181c1e",
+                    "tertiary-container": "#2b2f31",
+                    "outline-variant": "#c4c6d1",
+                    "surface-tint": "#3e5e95",
+                    "primary-fixed": "#d7e2ff",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#7796d1",
+                    "primary-fixed-dim": "#abc7ff",
+                    "on-background": "#1a1c1e",
+                    "tertiary-fixed": "#e0e3e5",
+                    "secondary-fixed": "#d4e4f6",
+                    "surface-dim": "#dadadc",
+                    "tertiary": "#161a1c",
+                    "tertiary-fixed-dim": "#c4c7c9",
+                    "surface-container": "#eeeef0",
+                    "on-primary-fixed": "#001b3f",
+                    "secondary-container": "#d1e1f4",
+                    "primary-container": "#002d62",
+                    "surface": "#f9f9fc",
+                    "on-surface-variant": "#43474f",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#50606f",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#b8c8da",
+                    "on-primary-fixed-variant": "#24467c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-md": "32px",
+                    "stack-lg": "64px",
+                    "margin-edge": "32px",
+                    "gutter": "24px",
+                    "base-unit": "8px",
+                    "container-max-width": "1280px",
+                    "stack-sm": "16px"
+            },
+            "fontFamily": {
+                    "label-bold": ["Inter"],
+                    "section-title": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-base": ["Inter"],
+                    "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                    "label-bold": ["14px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "section-title": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "800"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-base": ["16px", {"lineHeight": "24px", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .blueprint-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(0, 45, 98, 0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(0, 45, 98, 0.05) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-base">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white border-b border-slate-200">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-8 h-20">
+<div class="text-xl font-black text-[#002D62] tracking-tighter">IndustrialSteel</div>
+<nav class="hidden md:flex items-center space-x-8 font-['Inter'] tracking-tight text-sm font-semibold uppercase">
+<a class="text-slate-600 hover:text-[#002D62] transition-colors duration-200" href="#">Solutions</a>
+<a class="text-[#002D62] border-b-2 border-[#002D62] pb-1" href="#">Production</a>
+<a class="text-slate-600 hover:text-[#002D62] transition-colors duration-200" href="#">Engineering</a>
+<a class="text-slate-600 hover:text-[#002D62] transition-colors duration-200" href="#">Sustainability</a>
+<a class="text-slate-600 hover:text-[#002D62] transition-colors duration-200" href="#">Company</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="text-slate-600 hover:text-[#002D62] transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-primary-container text-white px-6 py-3 font-label-bold text-label-bold uppercase tracking-wider hover:opacity-90 transition-opacity">
+                    Request Quote
+                </button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[400px] flex items-center justify-center bg-primary overflow-hidden">
+<div class="absolute inset-0 opacity-30 mix-blend-overlay">
+<img class="w-full h-full object-cover" data-alt="Close-up shot of heavy duty industrial steel fabrication process. Sparks fly from a high-precision welding machine in a dark, moody factory environment. The lighting is focused and dramatic, highlighting the metallic texture and engineering precision of IndustrialSteel's production line. Clean blue and gray tones dominate the scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqH2YnzEFqXM_SBHac_60yEw9wdbBz3NU-z-QjVLhRNGzThA9ZybaxZwu4rcK7PYWu6AfY_bsmnVKSMsfYbYiwS_SnrionCjLR30HmjL_5TIEJw_xjObhMoDexRdNkHTiz48w8Xnf-5FeudwzsF99Clnl2ZC0KSQONdBC5B7lx4q9PjOSFx7eQI0XIRKHLMyZ1f1aatuvz4boInh4n_WEht0EMnslR4XwNU8kDPuaURPRc8N1kH8pcV-zPAsKDTGluQBFjzqqFdjY"/>
+</div>
+<div class="relative z-10 text-center px-8">
+<h2 class="text-surface-container-lowest font-section-title text-section-title uppercase mb-4">Manufacturing Excellence</h2>
+<h1 class="text-white font-display-lg text-display-lg max-w-3xl mx-auto">Precision Engineering &amp; Industrial Services</h1>
+<p class="text-primary-fixed mt-6 max-w-2xl mx-auto text-lg">Delivering high-performance manufacturing solutions across seven core specialized disciplines, engineered for structural integrity and technical superiority.</p>
+</div>
+</section>
+<!-- Services Section: Grid Layout -->
+<section class="max-w-[1280px] mx-auto px-8 py-20 blueprint-grid">
+<!-- CNC Machining -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center mb-32">
+<div class="md:col-span-5">
+<div class="w-12 h-1 bg-primary mb-6"></div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4 uppercase tracking-tighter">CNC Machining</h2>
+<p class="text-secondary font-body-base text-body-base mb-8 leading-relaxed">
+                        Our high-precision CNC machining centers deliver complex geometries with micron-level tolerances. We specialize in both small-batch prototyping and large-scale industrial production, ensuring consistency across every component.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">settings_suggest</span>
+<span class="text-on-surface font-label-bold text-label-bold uppercase">5-Axis Milling Capabilities</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">precision_manufacturing</span>
+<span class="text-on-surface font-label-bold text-label-bold uppercase">Micron-Level Tolerance (+/- 0.005mm)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">inventory_2</span>
+<span class="text-on-surface font-label-bold text-label-bold uppercase">Multi-Material Versatility (Steel, Alloys, Titanium)</span>
+</li>
+</ul>
+</div>
+<div class="md:col-span-7">
+<div class="border border-slate-200 bg-white p-4">
+<img class="w-full h-[400px] object-cover border border-slate-100" data-alt="A high-performance CNC milling machine in action, cutting a complex steel component with specialized coolant spray. The image is bright, professional, and sharp, capturing the technical precision of the engineering process. The background is a clean, organized industrial facility with a soft-focus depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo51ruqoJLf2XGS9Dlr-7OxzgCToUb8-A6G9kdvjNYNB2C30rEM2QNbdKZPLJQh8Y4r7NdHUU0YlOTZB-u9rkvXqCkEuQZDWXvn5fD6eawuc1z1sNtqFBR5wJHmebNjyCIRs4WXNaDV77Df-nl4oXFk68MMNbl9uv2_m_cxLu93hMGOtRSCvbjj1D18P6UaIbmThEQUQskNz3L4FvYpFpp5zA3zfhP_ul2qhNIEbXalM7VJfA9qc19aLmTb4Yt1xL0k41VVMqNBi0"/>
+</div>
+</div>
+</div>
+<!-- CNC Plasma Cutting & Metal Forging -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-32">
+<!-- CNC Plasma Cutting -->
+<div class="border border-slate-200 bg-white flex flex-col hover:border-primary transition-colors duration-300">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Industrial plasma cutter slicing through a thick steel plate with vibrant blue and orange electrical arcs. The composition is a dynamic top-down view showing the clean kerf and precise edge quality. The atmosphere is professional and highlights advanced manufacturing technology in a light-mode factory setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA87yPyKIY2Jq677aDFjE1YPshcx_Oy1hWZQ-J1sMe3I59huBuS0HCgU5p0QZn9j43FmQRybDzxNNp-dQnBEGNb5a8wEyD8G94ieof4VZoU4QkqIiHHh0qgIAefGk8Sad6QJWldbeQNHqr-5ooe9aap5cw67PlqPYT89fwRHhOFD00LhlHc3PBuorJmYWKlE3kxfjHpa1FI33MSAJp85IX69SP8NkgC-xaDYDkjGDy0yOVR5gI44X6jYS1FAHG9FSC0-apalJAePIM"/>
+</div>
+<div class="p-8 flex-1">
+<h3 class="font-headline-md text-xl text-primary mb-3 uppercase tracking-tighter">CNC Plasma Cutting</h3>
+<p class="text-secondary font-body-base text-sm mb-6">Utilizing state-of-the-art thermal cutting technology to profile heavy steel plates with extreme accuracy and clean edges.</p>
+<div class="pt-6 border-t border-slate-100 space-y-2">
+<div class="flex justify-between text-label-bold text-xs uppercase tracking-widest text-slate-400">
+<span>Plate Thickness</span>
+<span class="text-primary">Up to 150mm</span>
+</div>
+<div class="flex justify-between text-label-bold text-xs uppercase tracking-widest text-slate-400">
+<span>Edge Quality</span>
+<span class="text-primary">ISO 9013 Class 3</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Metal Forging -->
+<div class="border border-slate-200 bg-white flex flex-col hover:border-primary transition-colors duration-300">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A massive hydraulic forging press shaping a glowing hot steel ingot in a professional manufacturing plant. The scene captures the raw power and heat of industrial metalworking, balanced with modern safety and clean workshop standards. Lighting is high-key with warm orange accents from the heated metal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKOTZvfsHClSpfOJ1r37L0jvZnqQb-qW3esGzeZu1yIezE6qA6degDNrSW0DtneBNn1xjkzVVjcB9A_7suKR5CxNqeGeS2t_6arbypx6UQrxXn02BTSfVjPPU01UCmgOeKGdZ0vYYAri5V7Vrq0EiNLFnBm7ZdKDlNu0ZDwWMu1aii_dyHC8Jrn3QDe2J_5rZvcD5zZFvTns8hyklY961Fl3wX57dyudw8_HpMHu8KzpEjrx7VzJ1XXdSFOr_zL83DcrT4XAMQtMQ"/>
+</div>
+<div class="p-8 flex-1">
+<h3 class="font-headline-md text-xl text-primary mb-3 uppercase tracking-tighter">Metal Forging</h3>
+<p class="text-secondary font-body-base text-sm mb-6">Structural integrity through heat and pressure. Our forging process refines the grain structure for maximum fatigue resistance.</p>
+<div class="pt-6 border-t border-slate-100 space-y-2">
+<div class="flex justify-between text-label-bold text-xs uppercase tracking-widest text-slate-400">
+<span>Max Force</span>
+<span class="text-primary">5000 Tons</span>
+</div>
+<div class="flex justify-between text-label-bold text-xs uppercase tracking-widest text-slate-400">
+<span>Process</span>
+<span class="text-primary">Open &amp; Closed Die</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Welding -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center mb-32">
+<div class="md:col-span-7 order-2 md:order-1">
+<div class="border border-slate-200 bg-white p-4">
+<img class="w-full h-[400px] object-cover border border-slate-100" data-alt="A specialized welding robotic arm performing high-precision TIG welding on a structural steel frame. The image emphasizes automation and reliability in a brightly lit industrial workspace. The sparks are minimal and controlled, showcasing the efficiency and cleanliness of modern industrial steel fabrication techniques." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3nYQSmz5Zdp_CZsTtjQI6yJGckwyAEaxlrKNBJZf9d6M0czBairR0sGnT7csRucrzd7udeq86ICEPyYy6VLz35gpCBP6BAjHCvBUivK7DPJddto_Ct62yyIeojrrF4o-Pb5IQyBLh2QMK5rj-D0B1bmOhld45W77S69BPKgQkVBT4iBSfL3HxrUN8GYKmTXh1_JIKrIckSUshmFfRplPivPWFjdrRRy26NZtDDfVKWl_55yxF0e2IBoTSYq8l1P_egtVwcwYhQUc"/>
+</div>
+</div>
+<div class="md:col-span-5 order-1 md:order-2">
+<div class="w-12 h-1 bg-primary mb-6"></div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4 uppercase tracking-tighter">Precision Welding</h2>
+<p class="text-secondary font-body-base text-body-base mb-8 leading-relaxed">
+                        Certified structural welding services employing MIG, TIG, and Robotic Submerged Arc processes. Every joint undergoes rigorous ultrasonic testing to meet global safety standards.
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-surface-container-low border border-slate-100">
+<span class="material-symbols-outlined text-primary mb-2">verified</span>
+<div class="text-label-bold text-xs uppercase tracking-widest text-slate-500">ASME Certified</div>
+</div>
+<div class="p-4 bg-surface-container-low border border-slate-100">
+<span class="material-symbols-outlined text-primary mb-2">biotech</span>
+<span class="text-label-bold text-xs uppercase tracking-widest text-slate-500">NDT Testing</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Finishing Services: Bento Grid -->
+<div class="mb-32">
+<h2 class="font-headline-md text-headline-md text-primary mb-12 uppercase tracking-tighter text-center">Surface Engineering &amp; Finishing</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Sandblasting -->
+<div class="bg-white border border-slate-200 p-8 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-[#002D62] text-4xl mb-4">texture</span>
+<h4 class="font-label-bold text-lg uppercase text-primary mb-4">Sandblasting</h4>
+<p class="text-secondary text-sm leading-relaxed mb-6">Controlled abrasive blasting to prepare surfaces for coating, removing oxides and creating the ideal mechanical bond.</p>
+</div>
+<ul class="space-y-2 border-t border-slate-100 pt-6">
+<li class="text-xs uppercase font-bold text-slate-400 flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-primary"></span> SA 2.5 Standard
+                            </li>
+<li class="text-xs uppercase font-bold text-slate-400 flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-primary"></span> Profile Verification
+                            </li>
+</ul>
+</div>
+<!-- Electro Galvanized -->
+<div class="bg-primary-container p-8 flex flex-col justify-between text-white">
+<div>
+<span class="material-symbols-outlined text-blue-400 text-4xl mb-4">shield</span>
+<h4 class="font-label-bold text-lg uppercase mb-4">Electro Galvanized</h4>
+<p class="text-on-primary-container text-sm leading-relaxed mb-6">Electrolytic application of zinc layer for superior corrosion resistance and a uniform aesthetic finish.</p>
+</div>
+<ul class="space-y-2 border-t border-white/10 pt-6">
+<li class="text-xs uppercase font-bold text-blue-300 flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-blue-400"></span> ASTM B633 Compliant
+                            </li>
+<li class="text-xs uppercase font-bold text-blue-300 flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-blue-400"></span> Salt Spray Tested
+                            </li>
+</ul>
+</div>
+<!-- Electrostatic Powder Coating -->
+<div class="bg-white border border-slate-200 p-8 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-[#002D62] text-4xl mb-4">format_paint</span>
+<h4 class="font-label-bold text-lg uppercase text-primary mb-4">Powder Coating</h4>
+<p class="text-secondary text-sm leading-relaxed mb-6">Advanced electrostatic application of polymer powders, cured to create a hard finish tougher than conventional paint.</p>
+</div>
+<ul class="space-y-2 border-t border-slate-100 pt-6">
+<li class="text-xs uppercase font-bold text-slate-400 flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-primary"></span> RAL Color Matching
+                            </li>
+<li class="text-xs uppercase font-bold text-slate-400 flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-primary"></span> UV Resistance
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-surface-container-low border-t border-slate-200">
+<div class="max-w-[1280px] mx-auto px-8 py-20 flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="max-w-2xl text-center md:text-left">
+<h2 class="font-headline-md text-headline-md text-primary uppercase mb-4">Technical consultation</h2>
+<p class="text-secondary">Consult with our lead engineers for project feasibility studies and material specification guidance.</p>
+</div>
+<div class="flex gap-4">
+<button class="bg-primary text-white px-10 py-4 font-label-bold uppercase tracking-widest hover:bg-on-primary-fixed transition-colors">
+                        Book a Technical Call
+                    </button>
+<button class="border border-slate-300 bg-white text-primary px-10 py-4 font-label-bold uppercase tracking-widest hover:bg-slate-50 transition-colors">
+                        Capabilities Deck (PDF)
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="max-w-[1280px] mx-auto px-8 py-16 grid grid-cols-1 md:grid-cols-4 gap-12 font-['Inter'] text-sm leading-relaxed">
+<div class="md:col-span-1">
+<div class="text-lg font-bold text-[#002D62] mb-6">IndustrialSteel</div>
+<p class="text-slate-500 mb-6">Engineered for the future of industrial infrastructure and precision manufacturing.</p>
+<div class="flex space-x-4">
+<span class="material-symbols-outlined text-slate-400">precision_manufacturing</span>
+<span class="material-symbols-outlined text-slate-400">factory</span>
+<span class="material-symbols-outlined text-slate-400">engineering</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-[#002D62] uppercase mb-6 tracking-wider">Solutions</h4>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Aerospace</a></li>
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Energy &amp; Infrastructure</a></li>
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Heavy Machinery</a></li>
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Automotive</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-[#002D62] uppercase mb-6 tracking-wider">Quick Links</h4>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Compliance</a></li>
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Global Offices</a></li>
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Contact Us</a></li>
+<li><a class="hover:text-[#002D62] transition-colors" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-[#002D62] uppercase mb-6 tracking-wider">Contact</h4>
+<ul class="space-y-4 text-slate-500">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> sales@industrialsteel.com</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">phone</span> +1 (800) STEEL-MFG</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> 100 Foundry Way, Sheffield, UK</li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-8 py-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-xs uppercase tracking-widest">
+<p>© 2024 IndustrialSteel Manufacturing. All rights reserved.</p>
+<div class="flex space-x-8">
+<a class="hover:text-[#002D62]" href="#">Privacy Policy</a>
+<a class="hover:text-[#002D62]" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
